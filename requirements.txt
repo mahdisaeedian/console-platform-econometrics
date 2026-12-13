@@ -1,0 +1,10 @@
+linearmodels
+matplotlib
+numpy
+openpyxl
+pandas
+plotly
+scikit-learn
+scipy
+seaborn
+statsmodels
